@@ -7,7 +7,7 @@
             Console.Write("Введите трехзначное число: ");
 
             int number = Math.Abs(int.Parse(Console.ReadLine()));
-            Console.WriteLine("изменение для гитхаба");
+            Console.WriteLine("изменение для гитхаба"); Console.WriteLine("Изменение для фигмы."); Console.WriteLine("Изменение для фигмы."); Console.WriteLine("Изменение для фигмы."); Console.WriteLine("Изменение для фигмы."); Console.WriteLine("Изменение для фигмы.");
             // Разбиваем трехзначное число на отдельные цифры
             int digit1 = number / 100;         // Первая цифра 
             int digit2 = (number / 10) % 10;   // Вторая цифра 
